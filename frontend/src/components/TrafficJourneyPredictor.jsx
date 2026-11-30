@@ -828,42 +828,6 @@ export default function TrafficJourneyPredictor() {
             </button>
           </div>
 
-          {/* Active Auto-Testing Banner */}
-          {isAutoLooping && (
-            <div className="mt-4 p-4 bg-gradient-to-r from-amber-50/80 via-indigo-50/70 to-emerald-50/80 border border-amber-300 rounded-2xl text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs">
-              <div className="flex items-center gap-2.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-ping"></span>
-                <div>
-                  <div className="flex items-center gap-2">
-                    <span className="font-bold text-slate-900">Continuous RL Journey Auto-Testing Active</span>
-                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-300">
-                      ⏳ Queued as PENDING
-                    </span>
-                  </div>
-                  <p className="text-slate-600 mt-0.5">
-                    Journey <strong className="text-indigo-700 font-mono">#{autoLoopCount}</strong> &bull; Auto-generating place-to-place combinations, computing exact travel times, and storing in RL queue for real-life ground data comparison.
-                  </p>
-                </div>
-              </div>
-
-              {autoLoopStats.lastRoute && (
-                <div className="flex flex-wrap items-center gap-2 font-mono text-[11px] shrink-0">
-                  <span className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-800 font-semibold shadow-2xs">
-                    {autoLoopStats.lastRoute}
-                  </span>
-                  <span className="px-2.5 py-1 rounded-lg bg-indigo-50 border border-indigo-200 text-indigo-700 font-bold">
-                    {autoLoopStats.lastTargetTimeStr}
-                  </span>
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold">
-                    {autoLoopStats.lastDuration}m ({autoLoopStats.lastLevel})
-                  </span>
-                  <span className="px-2.5 py-1 rounded-lg font-bold bg-amber-100 text-amber-800 border border-amber-300">
-                    PENDING {autoLoopStats.pendingId ? `(#${autoLoopStats.pendingId})` : ''}
-                  </span>
-                </div>
-              )}
-            </div>
-          )}
         </form>
       </div>
 
