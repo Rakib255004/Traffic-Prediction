@@ -774,14 +774,14 @@ export default function TrafficJourneyPredictor() {
             </p>
           )}
 
-          {/* Submit & Auto-Testing Actions */}
+          {/* Submit Action */}
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <button
               type="submit"
-              disabled={loading || isAutoLooping}
+              disabled={loading}
               className="w-full sm:w-auto px-8 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-60 text-white font-semibold text-sm transition flex items-center justify-center gap-2 shadow-sm cursor-pointer"
             >
-              {loading && !isAutoLooping ? (
+              {loading ? (
                 <>
                   <svg className="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
                     <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
