@@ -649,7 +649,7 @@ export default function TrafficJourneyPredictor() {
           )}
 
           {/* Submit Action */}
-          <div className="mt-6 flex flex-wrap items-center gap-3">
+          <div className="mt-6">
             <button
               type="submit"
               disabled={loading}
