@@ -315,9 +315,6 @@ export default function TrafficJourneyPredictor() {
     lastStatus: null,
   });
 
-  const autoLoopRunningRef = useRef(false);
-  const autoLoopTimeoutRef = useRef(null);
-  const autoLoopIndexRef = useRef(0);
 
 
 
