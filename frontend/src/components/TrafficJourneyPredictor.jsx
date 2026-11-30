@@ -319,13 +319,6 @@ export default function TrafficJourneyPredictor() {
   const autoLoopTimeoutRef = useRef(null);
   const autoLoopIndexRef = useRef(0);
 
-  // Clean up timer on unmount
-  useEffect(() => {
-    return () => {
-      autoLoopRunningRef.current = false;
-      if (autoLoopTimeoutRef.current) clearTimeout(autoLoopTimeoutRef.current);
-    };
-  }, []);
 
 
 
