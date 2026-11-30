@@ -303,17 +303,6 @@ export default function TrafficJourneyPredictor() {
     setSelectedAltIndex('primary');
   };
 
-  // Auto-Testing Reinforcement Loop State
-  const [isAutoLooping, setIsAutoLooping] = useState(false);
-  const [autoLoopCount, setAutoLoopCount] = useState(0);
-  const [autoLoopStats, setAutoLoopStats] = useState({
-    successCount: 0,
-    failCount: 0,
-    lastRoute: '',
-    lastReward: null,
-    lastErrorPct: null,
-    lastStatus: null,
-  });
 
 
 
