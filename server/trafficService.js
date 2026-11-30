@@ -1363,7 +1363,7 @@ async function fetchOsrmRoadGeometry(waypoints) {
 
 // Predict journey endpoint supporting Day/Date, Time, From, To
 // Powered by Google Maps Routes API v2 + OpenWeatherMap API + OSM Network
-export async function predictJourneyService({ date, day, time, from, to, isAutoTest = false }) {
+export async function predictJourneyService({ date, day, time, from, to }) {
   let resolvedDate = date;
   let resolvedDay = day;
 
