@@ -422,17 +422,6 @@ export default function TrafficJourneyPredictor() {
     }
   }, [DATE_OFFSETS, TIME_VARIANTS]);
 
-  const toggleAutoLoop = () => {
-    if (isAutoLooping) {
-      autoLoopRunningRef.current = false;
-      setIsAutoLooping(false);
-      if (autoLoopTimeoutRef.current) clearTimeout(autoLoopTimeoutRef.current);
-    } else {
-      autoLoopRunningRef.current = true;
-      setIsAutoLooping(true);
-      executeNextAutoJourney();
-    }
-  };
 
   // Validate + submit
   const handleSubmit = async (e) => {
