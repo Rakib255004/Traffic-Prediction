@@ -799,33 +799,6 @@ export default function TrafficJourneyPredictor() {
               )}
             </button>
 
-            {/* Continuous Auto-Testing Loop Button for Reinforcement Learning */}
-            <button
-              type="button"
-              onClick={toggleAutoLoop}
-              className={`w-full sm:w-auto px-6 py-3 rounded-xl font-semibold text-sm transition flex items-center justify-center gap-2.5 shadow-sm cursor-pointer border ${
-                isAutoLooping
-                  ? 'bg-rose-600 hover:bg-rose-700 text-white border-rose-700 shadow-rose-200'
-                  : 'bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-600 active:scale-95 shadow-emerald-200'
-              }`}
-              title={
-                isAutoLooping
-                  ? 'Click to stop the automated prediction & reinforcement learning loop'
-                  : 'Automatically cycles through route combinations, generates journey predictions, and compares them with ground truth in Reinforcement Learning until stopped'
-              }
-            >
-              {isAutoLooping ? (
-                <>
-                  <span className="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
-                  <span>⏹️ Stop Auto Loop ({autoLoopCount} tested)</span>
-                </>
-              ) : (
-                <>
-                  <span>⚡</span>
-                  <span>Auto-Test Reinforcement (Continuous Loop)</span>
-                </>
-              )}
-            </button>
           </div>
 
         </form>
