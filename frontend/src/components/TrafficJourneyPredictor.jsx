@@ -327,19 +327,6 @@ export default function TrafficJourneyPredictor() {
     };
   }, []);
 
-  const TIME_VARIANTS = useMemo(() => [
-    '08:30', // Morning Peak Rush
-    '09:45', // High Morning Bottleneck
-    '11:15', // Late Morning Flow
-    '13:30', // Midday Traffic
-    '15:15', // School/Office departure
-    '17:30', // Evening Peak Rush
-    '18:45', // Heavy Evening Peak
-    '20:30', // Night Steady Flow
-    '22:00', // Free-flow Late Night
-  ], []);
-
-  const DATE_OFFSETS = useMemo(() => [0, 1, 2, 3, 4, 5], []);
 
 
 
